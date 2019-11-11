@@ -1,0 +1,3 @@
+Preparations
+1. Install python...
+
