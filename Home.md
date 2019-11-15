@@ -7,5 +7,7 @@ Or, copy the ltoekn file to your running machine from another machine where a lt
 
 ### Spider 
 1. Install python3...
-2. 
+2. Install 
 
+###Run
+Type python main.py
